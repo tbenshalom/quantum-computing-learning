@@ -1,0 +1,29 @@
+---
+description: Current step in the quantum software curriculum
+alwaysApply: true
+---
+
+# Learning progress
+
+Read `PROGRESS.md` for the full log. The block below is the current step. On any change to progress, update this block, `PROGRESS.md`, the status column in `CURRICULUM.md`, and that chapter's `README.md` in the same turn.
+
+## Current step
+
+Chapter 1, folder `01_qc_math`, status **in progress**. Do not start chapter 2.
+
+The learner has not finished the chapter. Next action is theirs: read `01_qc_math/lesson.md`, then complete `01_qc_math/exercises/capstone.py` so a length-4 tensor-product state, multiplied by a 4×4 unitary, keeps norm 1. The script still raises `NotImplementedError` until they fill in `state` and `gate`.
+
+## Already done
+
+- 14 chapter folders exist, prefixes `01_` through `14_`. Import names stay unnumbered (`import qc_math`).
+- Chapter 1 content, goals, and completion check are agreed. See `01_qc_math/README.md`.
+- Lesson, library (`src/qc_math/ops.py`), and tests are written. On 2026-12-04, 9 tests passed with the venv at `01_qc_math/.venv`.
+- Chapters 2–14 are topic outlines only. No lessons or code. Agree on content, goals, and the completion check before writing any of them.
+
+## Standing decisions
+
+- Learning files are English. Chat replies use the language of the user's message.
+- Chapters 1–10 are a NumPy statevector simulator. Chapters 11–14 use Qiskit.
+- Each chapter's materials stay inside that chapter's folder.
+- Inner product in `qc_math` is `<u|v>`: the first argument is conjugated.
+- The project is stored at https://github.com/tbenshalom/quantum-computing-learning. `01_qc_math/.venv` stays local.

@@ -1,0 +1,42 @@
+---
+description: Quantum software curriculum process and language
+alwaysApply: true
+---
+
+# Quantum curriculum
+
+This repo is a step-by-step quantum software curriculum for a working software developer. The chapter catalog is `CURRICULUM.md`. The current step is in `.cursor/rules/learning-progress.mdc` and `PROGRESS.md`. Update both, plus `CURRICULUM.md` and the chapter README, whenever progress changes.
+
+## Language
+
+- Write every learning file in English: READMEs, lessons, code comments, tests, and docstrings.
+- In chat, reply in the language the user used. Hebrew questions get Hebrew answers.
+
+## How a chapter starts
+
+Do not write a chapter's lessons, exercises, or API until the user has agreed on three things for that chapter:
+
+1. Content (the topics actually covered)
+2. Goals
+3. How we know the chapter is finished
+
+Agree on those in chat first. Then put all of that chapter's materials only inside its library directory.
+
+## Libraries
+
+Work in this order. Folder names use a two-digit prefix so the explorer lists them in study order. Python import names stay unnumbered (`qc_math`, not `01_qc_math`). Each chapter imports only earlier ones. `01_qc_math` through `10_qc_shor` are a NumPy simulator the learner builds. `11_qc_variational` through `14_qc_hardware` use Qiskit.
+
+1. `01_qc_math`
+2. `02_qc_state`
+3. `03_qc_gates`
+4. `04_qc_circuit`
+5. `05_qc_entanglement`
+6. `06_qc_protocols`
+7. `07_qc_oracles`
+8. `08_qc_grover`
+9. `09_qc_fourier`
+10. `10_qc_shor`
+11. `11_qc_variational`
+12. `12_qc_vqe`
+13. `13_qc_qaoa`
+14. `14_qc_hardware`
