@@ -1,0 +1,9 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/01_qc_math/.venv/Scripts/python.exe",
+  "python.pythonPath": "${workspaceFolder}/01_qc_math/.venv/Scripts/python.exe",
+  "python.venvPath": "${workspaceFolder}/01_qc_math",
+  "cursorpyright.importStrategy": "useBundled",
+  "cursorpyright.analysis.extraPaths": [
+    "01_qc_math/src"
+  ]
+}

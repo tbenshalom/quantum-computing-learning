@@ -1,6 +1,6 @@
 # Quantum software curriculum
 
-Current step: chapter 1 (`01_qc_math`) is in progress. The learner reads `01_qc_math/lesson.md` and finishes `01_qc_math/exercises/capstone.py`. Details and the decision log are in `PROGRESS.md`.
+Current step: chapter 2 (`02_qc_state`) is in progress. The learner implements `src/qc_state/state.py` and then `exercises/capstone.py`. Details and the decision log are in `PROGRESS.md`.
 
 A working software developer learns quantum programming by building one library per chapter. Lessons, exercises, and code for a chapter live only in that chapter's directory. Everything in those directories is written in English.
 
@@ -12,8 +12,8 @@ Chapters 1–10 are a small statevector simulator written with NumPy. Each libra
 
 | # | Folder | Subject | Status |
 |---|---|---|---|
-| 1 | `01_qc_math` | Complex vectors, unitary matrices, tensor products | in progress |
-| 2 | `02_qc_state` | Qubit and register statevectors | not started |
+| 1 | `01_qc_math` | Complex vectors, unitary matrices, tensor products | done |
+| 2 | `02_qc_state` | Qubit and register statevectors | in progress |
 | 3 | `03_qc_gates` | Single-qubit and two-qubit gates | not started |
 | 4 | `04_qc_circuit` | Circuits, probabilities, and shots | not started |
 | 5 | `05_qc_entanglement` | Bell states and partial measurement | not started |

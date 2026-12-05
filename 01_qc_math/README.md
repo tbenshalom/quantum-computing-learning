@@ -1,8 +1,8 @@
 # 01_qc_math
 
-Status: in progress
+Status: done
 
-Complex linear algebra for quantum states and gates. NumPy only. No qubits yet. The folder is numbered so it sorts first. The Python package inside it is still imported as `qc_math`.
+Complex linear algebra for quantum states and gates. NumPy only. No qubits yet. The folder is numbered so it sorts first. The Python package inside it is still imported as `qc_math`. Explanations of this chapter use `summary.md`.
 
 ## Goals
 

@@ -1,0 +1,5 @@
+{
+  "venvPath": "01_qc_math",
+  "venv": ".venv",
+  "extraPaths": ["01_qc_math/src"]
+}

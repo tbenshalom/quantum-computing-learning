@@ -9,23 +9,17 @@ Read `PROGRESS.md` for the full log. The block below is the current step. On any
 
 ## Current step
 
-Chapter 1, folder `01_qc_math`, status **in progress**. Do not start chapter 2.
+Chapter 2, folder `02_qc_state`, status **in progress**. Do not start chapter 3.
 
-The learner recomputed `U† U` as `[[1, 0], [0, 1]]`, so that matrix is unitary. The open task is the tensor product below. The learner has not returned the four entries. Do not state the result.
-
-```text
-[ 1 + 1j ] ⊗ [ 1j ]
-[ 2      ]   [ 3  ]
-```
-
-Do not state a norm, a modulus, or the final result in a task; the learner computes those. The capstone in `01_qc_math/exercises/capstone.py` stays untouched until the lesson reaches it.
+Content, goals, and the completion check are agreed. See `02_qc_state/README.md`. The lesson, signatures, and tests are written. The learner implements the function bodies in `src/qc_state/state.py`. Do not fill those bodies in. The open task is to make `tests/test_state.py` pass, then finish `exercises/capstone.py`. Do not fill the two `None` lines in the capstone. Do not state a norm, a modulus, or the final result in a task.
 
 ## Already done
 
 - 14 chapter folders exist, prefixes `01_` through `14_`. Import names stay unnumbered (`import qc_math`).
 - Chapter 1 content, goals, and completion check are agreed. See `01_qc_math/README.md`.
-- Lesson, library (`src/qc_math/ops.py`), and tests are written. On 2026-12-04, 9 tests passed with the venv at `01_qc_math/.venv`.
-- Chapters 2–14 are topic outlines only. No lessons or code. Agree on content, goals, and the completion check before writing any of them.
+- Lesson, library (`src/qc_math/ops.py`), and tests are written. On 2026-12-04, 9 tests passed with the venv at `01_qc_math/.venv`. The capstone passed on 2026-12-05.
+- Chapter 2 content, goals, and completion check are agreed. Lesson, signatures, and tests are in `02_qc_state`. Function bodies are still `NotImplementedError`.
+- Chapters 3–14 are topic outlines only. No lessons or code. Agree on content, goals, and the completion check before writing any of them.
 
 ## Standing decisions
 
@@ -34,4 +28,7 @@ Do not state a norm, a modulus, or the final result in a task; the learner compu
 - Each chapter's materials stay inside that chapter's folder.
 - Inner product in `qc_math` is `<u|v>`: the first argument is conjugated.
 - When assigning practice, do not state the norm, the modulus, or the final number. The learner calculates those.
+- From chapter 2 on, the learner implements the library functions. Write the lesson, the signatures, and the tests. Leave each function body for the learner. Do not fill it in. Chapter 1's `ops.py` stays as already written.
+- When explaining a chapter 1 concept, use `01_qc_math/summary.md`. Keep its wording, order, and examples.
+- When explaining a chapter 2 concept, use `02_qc_state/summary.md`. Keep its wording, order, and examples.
 - The project is stored at https://github.com/tbenshalom/quantum-computing-learning. `01_qc_math/.venv` stays local.

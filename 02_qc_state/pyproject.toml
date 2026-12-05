@@ -1,0 +1,13 @@
+[project]
+name = "qc-state"
+version = "0.1.0"
+description = "Qubit and register statevectors for the quantum software curriculum"
+requires-python = ">=3.10"
+dependencies = ["numpy"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "../01_qc_math/src"]
+testpaths = ["tests"]

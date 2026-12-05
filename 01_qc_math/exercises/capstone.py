@@ -20,11 +20,11 @@ def main() -> None:
     right = normalize(np.array([2, -1], dtype=complex))
 
     # Replace the next line. state must be tensor(left, right).
-    state = None
+    state = tensor(left, right)
 
     hadamard = np.array([[1, 1], [1, -1]], dtype=complex) / np.sqrt(2)
     # Replace the next line. gate must be a 4x4 unitary built with tensor.
-    gate = None
+    gate = tensor(hadamard, hadamard)
 
     if state is None or gate is None:
         raise NotImplementedError("build state and gate, then remove this guard")
